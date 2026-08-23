@@ -2,6 +2,14 @@
 
 CPAN modules written or maintained by Dave Cross.
 
+## Modules
+
+I'm just starting to build this page - more will be added in the coming weeks.
+
+* [App::HTTPThis](/app-httpthis/)
+* [MooX::Role::SEOTags](/moox-role-seotags/)
+* [WebServer::DirIndex](/webserver-dirindex/)
+
 ## Why is this an organisation?
 
 See [this blog post](https://perlhacks.com/2023/08/github-organisations/)
