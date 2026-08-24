@@ -8,6 +8,7 @@ I'm just starting to build this page - more will be added in the coming weeks.
 
 * [App::HTTPThis](/app-httpthis/)
 * [MooX::Role::SEOTags](/moox-role-seotags/)
+* [Perlanet](/perlanet/)
 * [WebServer::DirIndex](/webserver-dirindex/)
 
 ## Why is this an organisation?
